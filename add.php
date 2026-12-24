@@ -62,13 +62,11 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
             }
         }
     }
-
  
-  if (count($errors) === 0 && $poster !== null && !move_uploaded_file($file["tmp_name"], UPLOAD_DIR . $poster)) {
+    if (count($errors) === 0 && $poster !== null && !move_uploaded_file($file["tmp_name"], UPLOAD_DIR . $poster)) {
         $errors[] = "The poster could not be saved on the server.";
         $poster = null;
     }
-
  
     if (count($errors) === 0) {
         $events = loadEvents();
@@ -133,9 +131,8 @@ require __DIR__ . "/includes/header.php";
   <label for="description">Description (up to 300 characters)</label>
   <textarea id="description" name="description" rows="3"><?= e($old["description"]) ?></textarea>
  
- <label for="poster">Poster image (optional, JPG, PNG or WEBP, up to 1 MB)</label>
+  <label for="poster">Poster image (optional, JPG, PNG or WEBP, up to 1 MB)</label>
   <input id="poster" name="poster" type="file" accept="image/jpeg,image/png,image/webp">
-
  
   <button type="submit">Save event</button>
 </form>
