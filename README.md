@@ -11,4 +11,4 @@ Built for CIT331 Web Technologies, Lab 9.
 Put this folder inside XAMPP htdocs, start Apache and open
 http://localhost/cit331-lab9-campus-events/events.php
  
-Student: Malik Abdullah, Roll No 0040. YOUR ROLL NUMBER
+Student: Malik Abdullah, Roll No 0040 
